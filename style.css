@@ -1,0 +1,39 @@
+@import url("https://fonts.googleapis.com/css2?family=Alegreya+Sans+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Alegreya+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Italianno&display=swap");
+
+:root {
+  /* COLORS */
+  --color-main-dark: #792306;
+  --color-main: #b33619;
+  --color-main-light: #fdede8;
+  --color-neutral-dark: #463939;
+  --color-neutral-light: #fff;
+
+  /* dress code */
+  --color-dress-code-1: #68b075;
+  --color-dress-code-2: #0d448c;
+  --color-dress-code-3: #9f9f9f;
+
+  /* FONTS */
+  --text-ff-main: "Alegreya Sans", sans-serif;
+  --text-ff-main-small-caps: "Alegreya Sans SC", sans-serif;
+  --text-ff-secondary: "Italianno", cursive;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+body {
+  font-family: var(--text-ff-main);
+}
+
+.mobile {
+  display: none;
+}
+
+.logo {
+  font-family: var(--text-ff-secondary);
+}
