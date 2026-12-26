@@ -2,7 +2,7 @@
 
 :root {
   /* COLORS */
-  --color-main-dark: #792306;
+  --color-main-dark: #981b3d;
   --color-main: #b33619;
   --color-main-light: #fdede8;
   --color-neutral-dark: #463939;
@@ -17,7 +17,7 @@
   --text-ff-main: "Alegreya Sans", sans-serif;
   --text-ff-main-small-caps: "Alegreya Sans SC", sans-serif;
   --text-ff-secondary: "Italianno", cursive;
-  --text-size-body: 28px;
+  --text-size-body: 24px;
   --text-size-title: 72px;
   --text-size-small: 20px;
 
@@ -103,6 +103,9 @@ nav picture:has(a.logo) {
   display: grid;
   grid-template-rows: 1fr 1fr;
   font-size: 24px;
+
+  padding-top: 0px;
+  padding-bottom: 0px;
 }
 
 #hero div {
@@ -115,7 +118,7 @@ nav picture:has(a.logo) {
   gap: var(--spacing-s);
 }
 
-#hero div p:first-child {
+#hero div p:not(#timing) {
   font-style: italic;
 }
 
@@ -124,6 +127,10 @@ nav picture:has(a.logo) {
   font-weight: 400;
   font-size: 64px;
   line-height: 60px;
+}
+
+#timing {
+  font-weight: 900;
 }
 
 /* SECTION: PARTY */
