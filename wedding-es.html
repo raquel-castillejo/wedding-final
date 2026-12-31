@@ -16,6 +16,7 @@
   <body>
     <header>
       <nav class="nav--mobile">
+        <!-- logo mobile -->
         <picture>
           <a
             href="#"
@@ -28,6 +29,54 @@
           </a>
         </picture>
 
+        <div
+          class="full-menu"
+          id="fullMenu"
+        >
+          <picture
+            class="close"
+            onclick="closeMenu()"
+          >
+            <img
+              src="multimedia/icons/close.png"
+              alt="Cerrar menú"
+            />
+          </picture>
+          <ul>
+            <li>
+              <a
+                href="#"
+                class="logo"
+                >Alisson &<br />Marc Phillip</a
+              >
+            </li>
+            <li onclick="closeMenu()"><a href="#pre-wedding">Pre-boda</a></li>
+            <li onclick="closeMenu()"><a href="#wedding">Boda</a></li>
+            <li onclick="closeMenu()"><a href="#directions">Cómo llegar</a></li>
+            <li onclick="closeMenu()">
+              <a href="#accommodation">Alojamiento</a>
+            </li>
+            <li onclick="closeMenu()"><a href="#gifts-list">Regalos</a></li>
+            <li onclick="closeMenu()"><a href="#playlist">Playlist</a></li>
+            <li onclick="closeMenu()">
+              <a href="#rsvp">Confirma tu asistencia</a>
+            </li>
+            <li>
+              <a
+                href="wedding-de.html"
+                class="button"
+              >
+                <img
+                  src="multimedia/flags/germany-64.png"
+                  alt=""
+                />
+                <span>Auf deutsch ansehen</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- icon language -->
         <picture>
           <a href="wedding-de.html">
             <img
@@ -37,7 +86,11 @@
           </a>
         </picture>
 
-        <picture>
+        <!-- menu icon -->
+        <picture
+          id="openMenu"
+          onclick="openMenu()"
+        >
           <img
             src="multimedia/icons/menu.png"
             alt="Menú"
@@ -83,7 +136,7 @@
           <p>¡Nos casamos!</p>
           <h1>Allison &<br />Marc Phillip</h1>
           <p>De querernos de lejos<br />a querernos siempre cerca</p>
-          <p id="timing">Faltan <span id="countdown">150</span> días</p>
+          <p id="timing">Faltan <span id="countdown">···</span> días</p>
         </div>
       </section>
 
@@ -169,12 +222,15 @@
               alt=""
             />
             <h3>Consejos</h3>
-            <input
-              type="button"
-              value="Abrir"
-            />
+            <button
+              id="toggleTips"
+              class="button--toggle"
+              onclick="toggleTips()"
+            >
+              Abrir
+            </button>
           </header>
-          <ul>
+          <ul id="tips">
             <li>Llevar algo de abrigo para la noche ya que refresca.</li>
             <li>
               No usar blanco, ni champagne, ni blanco con estampados claros.
@@ -193,113 +249,118 @@
               alt=""
             />
             <h3>Horario</h3>
-            <input
-              type="button"
-              value="Abrir"
-            />
+            <button
+              id="toggleTimetable"
+              class="button--toggle"
+              onclick="toggleTimetable()"
+            >
+              Abrir
+            </button>
           </header>
-          <ul class="icon-list">
-            <li>
-              <img
-                src="multimedia/icons/info-wed/toast.png"
-                alt=""
-              />
-              <p>
-                <span class="hour">18.00</span>
-                <br />
-                Recepción de los invitados y copa de bienvenida.
-              </p>
-            </li>
-            <li>
-              <img
-                src="multimedia/icons/info-wed/ring.png"
-                alt=""
-              />
-              <p>
-                <span class="hour">18.30</span>
-                <br />
-                Ceremonia nupcial
-              </p>
-            </li>
-            <li>
-              <img
-                src="multimedia/icons/info-wed/coctel.png"
-                alt=""
-              />
-              <p>
-                <span class="hour">19.30</span>
-                <br />
-                Recepción y cócteles
-              </p>
-            </li>
-            <li>
-              <img
-                src="multimedia/icons/info-wed/plates.png"
-                alt=""
-              />
-              <p>
-                <span class="hour">21.30</span>
-                <br />
-                Cena de gala
-              </p>
-            </li>
-            <li>
-              <img
-                src="multimedia/icons/info-wed/music-heart.png"
-                alt=""
-              />
-              <p>
-                <span class="hour">23.30</span>
-                <br />
-                Baile inaugural de los novios
-              </p>
-            </li>
-            <li>
-              <img
-                src="multimedia/icons/info-wed/music.png"
-                alt=""
-              />
-              <p>
-                <span class="hour">00.00</span>
-                <br />
-                Apertura de la pista de baile
-              </p>
-            </li>
-            <li>
-              <img
-                src="multimedia/icons/info-wed/confeti.png"
-                alt=""
-              />
-              <p>
-                <span class="hour">00.30</span>
-                <br />
-                Celebración y baile.
-              </p>
-            </li>
-            <li>
-              <img
-                src="multimedia/icons/info-wed/tapas.png"
-                alt=""
-              />
-              <p>
-                <span class="hour">02.00</span>
-                <br />
-                Recena
-              </p>
-            </li>
-            <li>
-              <img
-                src="multimedia/icons/info-wed/confeti.png"
-                alt=""
-              />
-              <p>
-                <span class="hour">05.00</span>
-                <br />
-                Fin de la celebración.
-              </p>
-            </li>
-          </ul>
-          <p class="note">Nota: son horarios orientativos.</p>
+          <div id="timetable">
+            <ul class="icon-list">
+              <li>
+                <img
+                  src="multimedia/icons/info-wed/toast.png"
+                  alt=""
+                />
+                <p>
+                  <span class="hour">18.00</span>
+                  <br />
+                  Recepción de los invitados y copa de bienvenida.
+                </p>
+              </li>
+              <li>
+                <img
+                  src="multimedia/icons/info-wed/ring.png"
+                  alt=""
+                />
+                <p>
+                  <span class="hour">18.30</span>
+                  <br />
+                  Ceremonia nupcial
+                </p>
+              </li>
+              <li>
+                <img
+                  src="multimedia/icons/info-wed/coctel.png"
+                  alt=""
+                />
+                <p>
+                  <span class="hour">19.30</span>
+                  <br />
+                  Recepción y cócteles
+                </p>
+              </li>
+              <li>
+                <img
+                  src="multimedia/icons/info-wed/plates.png"
+                  alt=""
+                />
+                <p>
+                  <span class="hour">21.30</span>
+                  <br />
+                  Cena de gala
+                </p>
+              </li>
+              <li>
+                <img
+                  src="multimedia/icons/info-wed/music-heart.png"
+                  alt=""
+                />
+                <p>
+                  <span class="hour">23.30</span>
+                  <br />
+                  Baile inaugural de los novios
+                </p>
+              </li>
+              <li>
+                <img
+                  src="multimedia/icons/info-wed/music.png"
+                  alt=""
+                />
+                <p>
+                  <span class="hour">00.00</span>
+                  <br />
+                  Apertura de la pista de baile
+                </p>
+              </li>
+              <li>
+                <img
+                  src="multimedia/icons/info-wed/confeti.png"
+                  alt=""
+                />
+                <p>
+                  <span class="hour">00.30</span>
+                  <br />
+                  Celebración y baile.
+                </p>
+              </li>
+              <li>
+                <img
+                  src="multimedia/icons/info-wed/tapas.png"
+                  alt=""
+                />
+                <p>
+                  <span class="hour">02.00</span>
+                  <br />
+                  Recena
+                </p>
+              </li>
+              <li>
+                <img
+                  src="multimedia/icons/info-wed/confeti.png"
+                  alt=""
+                />
+                <p>
+                  <span class="hour">05.00</span>
+                  <br />
+                  Fin de la celebración.
+                </p>
+              </li>
+            </ul>
+            <p class="note">Nota: son horarios orientativos.</p>
+          </div>
         </article>
       </section>
 
@@ -427,7 +488,7 @@
           </li>
 
           <!-- Ocean Drive Madrid -->
-          <li>
+          <li class="anotherHotel">
             <p>
               <a
                 href="#"
@@ -450,12 +511,12 @@
           </li>
 
           <!-- hotel Wellington -->
-          <li>
+          <li class="anotherHotel">
             <p>
               <a
                 href="#"
                 class="link"
-                >hotel Wellington<span class="link-arrow">&#x2197;</span></a
+                >Hotel Wellington<span class="link-arrow">&#x2197;</span></a
               >
             </p>
             <p>C/ Velázquez, 8</p>
@@ -473,7 +534,7 @@
           </li>
 
           <!-- Novotel Madrid Center -->
-          <li>
+          <li class="anotherHotel">
             <p>
               <a
                 href="#"
@@ -495,7 +556,7 @@
           </li>
 
           <!-- AC Hotel Avenida de América -->
-          <li>
+          <li class="anotherHotel">
             <p>
               <a
                 href="#"
@@ -518,6 +579,14 @@
             /></a>
           </li>
         </ul>
+
+        <button
+          id="toggleHotels"
+          class="button--toggle"
+          onclick="toggleHotels()"
+        >
+          + Ver más hoteles +
+        </button>
       </section>
 
       <section id="gifts-list">
@@ -576,6 +645,77 @@
       Gracias por acompañarnos en este momento tan especial. No dudéis en
       contactar con nosotros si tenéis cualquier duda.
     </p>
-    <p class="signature">Alisson & Marc Philipp</p>
+    <p class="signature">Alisson &&nbsp; Marc Philipp</p>
   </footer>
+
+  <script>
+    var menu = document.getElementById("fullMenu");
+    function openMenu() {
+      menu.style.display = "block";
+    }
+
+    function closeMenu() {
+      menu.style.display = "none";
+    }
+
+    function toggleTips() {
+      var x = document.getElementById("tips");
+      if (x.style.display === "none") {
+        x.style.display = "block";
+        document.getElementById("toggleTips").textContent = "Cerrar";
+      } else {
+        x.style.display = "none";
+        document.getElementById("toggleTips").textContent = "Abrir";
+      }
+    }
+
+    function toggleTimetable() {
+      var x = document.getElementById("timetable");
+      if (x.style.display === "none") {
+        x.style.display = "block";
+        document.getElementById("toggleTimetable").textContent = "Cerrar";
+      } else {
+        x.style.display = "none";
+        document.getElementById("toggleTimetable").textContent = "Abrir";
+      }
+    }
+
+    function toggleHotels() {
+      const hotels = document.querySelectorAll(".anotherHotel");
+      hotels.forEach((hotel) => {
+        // do something with each element
+
+        if (hotel.style.display === "none") {
+          hotel.style.display = "block";
+          document.getElementById("toggleHotels").textContent =
+            "- Ver menos hoteles -";
+        } else {
+          hotel.style.display = "none";
+          document.getElementById("toggleHotels").textContent =
+            "+ Ver más hoteles +";
+        }
+      });
+    }
+
+    // Converting string to required date format
+    let deadline = new Date("Jun 20, 2027 23:59:59").getTime();
+
+    let x = setInterval(function () {
+      // Getting current time in required format
+      let now = new Date().getTime();
+      // Calculating the difference
+      let t = deadline - now;
+      // Getting value of days, hours, minutes, seconds
+      let days = Math.floor(t / (1000 * 60 * 60 * 24));
+
+      // Output the remaining time
+      document.getElementById("countdown").textContent = days;
+
+      // Output for over time
+      if (t < 0) {
+        clearInterval(x);
+        document.getElementById("demo").textContent = "0";
+      }
+    }, 1000);
+  </script>
 </html>
