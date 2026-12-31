@@ -1,17 +1,13 @@
-@import url("https://fonts.googleapis.com/css2?family=Alegreya+Sans+SC:ital,wght@0,300;0,700;0,900;1,300;1,700;1,900&family=Alegreya+Sans:ital,wght@0,300;0,700;1,300;1,700&family=Italianno&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Alegreya+Sans+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Alegreya+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Italianno&display=swap");
 
 :root {
   /* COLORS */
   --color-main-dark: #981b3d;
-  --color-main: #b33619;
-  --color-main-light: #fdede8;
+  --color-main: #981b3d;
+  --color-main-light: #fbe9eb;
+  --color-secondary: #807637;
   --color-neutral-dark: #463939;
   --color-neutral-light: #fff;
-
-  /* dress code */
-  --color-dress-code-1: #68b075;
-  --color-dress-code-2: #0d448c;
-  --color-dress-code-3: #9f9f9f;
 
   /* FONTS */
   --text-ff-main: "Alegreya Sans", sans-serif;
@@ -25,7 +21,7 @@
   --spacing-xxs: 4px;
   --spacing-xs: 8px;
   --spacing-s: 16px;
-  --spacing-m: 32px;
+  --spacing-m: 24px;
   --spacing-l: 48px;
   --spacing-xl: 64px;
 }
@@ -37,11 +33,27 @@
   list-style: none;
 }
 
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:visited {
+  color: inherit;
+}
+
 body {
   font-family: var(--text-ff-main);
-  font-weight: 300;
+  font-weight: 400;
   font-size: var(--text-size-body);
   width: 100vw;
+}
+
+.link {
+  text-decoration: underline;
+  text-underline-position: under;
+  text-wrap: balance;
+  line-height: 1.4;
 }
 
 section {
@@ -51,11 +63,133 @@ section {
   padding-bottom: var(--spacing-l);
 }
 
+section:not(:first-of-type) {
+  padding-top: var(--spacing-l);
+  padding-left: var(--spacing-s);
+  padding-right: var(--spacing-s);
+  padding-bottom: var(--spacing-l);
+}
+
+section:nth-of-type(even) {
+  background-color: var(--color-main-light);
+}
+
+section h2 {
+  margin-bottom: var(--spacing-m);
+  color: var(--color-secondary);
+}
+
+section:nth-of-type(even) h2 {
+  color: var(--color-main);
+}
+
+.icon-list li {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--spacing-s);
+  text-align: left;
+  margin-bottom: var(--spacing-s);
+}
+
+.note {
+  font-style: italic;
+}
+
+article:first-of-type {
+  border-top: 3px solid var(--color-secondary);
+  margin-top: var(--spacing-l);
+}
+
+article {
+  text-align: left;
+  border-bottom: 3px solid var(--color-secondary);
+}
+
+article header {
+  color: var(--color-secondary);
+
+  padding-top: var(--spacing-s);
+  padding-bottom: var(--spacing-s);
+  border-bottom: 0px solid transparent;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--spacing-s);
+}
+
+h3 {
+  color: inherit;
+  font-family: var(--text-ff-main-small-caps);
+  text-transform: lowercase;
+  font-size: var(--text-size-body);
+}
+
+article input {
+  background-color: transparent;
+  border: none;
+
+  color: var(--color-secondary);
+  font-family: var(--text-ff-main-small-caps);
+  text-transform: lowercase;
+  font-size: var(--text-size-small);
+
+  text-decoration: underline;
+  text-underline-position: under;
+
+  justify-self: right;
+  margin-left: auto;
+}
+
+article input:hover {
+  cursor: pointer;
+}
+
+article header img {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+}
+
+article .icon-list img {
+  display: inline-block;
+  width: 75px;
+  height: 75px;
+}
+
+article ul,
+article .note {
+  margin-bottom: var(--spacing-m);
+}
+
+article .icon-list li,
+article li {
+  padding-bottom: var(--spacing-xs);
+  margin-bottom: var(--spacing-xs);
+  border-bottom: 1.2px solid var(--color-secondary);
+}
+
+article .icon-list li:first-child,
+article li:first-child {
+  margin-top: var(--spacing-xs);
+}
+
+article .icon-list li:last-child,
+article li:last-child {
+  border-bottom: 0px solid transparent;
+}
+
+.hour {
+  font-weight: 700;
+  font-variant-numeric: lining-nums;
+}
+
 h2 {
   font-family: var(--text-ff-secondary);
   font-weight: 400;
   font-size: var(--text-size-title);
-  line-height: var(--text-size-title);
+  line-height: 0.85;
 }
 
 picture {
@@ -133,9 +267,125 @@ nav picture:has(a.logo) {
   font-weight: 900;
 }
 
-/* SECTION: PARTY */
-/* ************** */
+#directions li {
+  background-color: var(--color-neutral-light);
+  border: 1.5px solid var(--color-main);
+  padding: var(--spacing-m);
+  padding-top: var(--spacing-s);
+}
 
-section > p {
-  font-size: var(--text-size-small);
+#directions li:first-of-type {
+  margin-bottom: var(--spacing-s);
+}
+
+#directions li img {
+  display: inline-block;
+  width: 100px;
+  height: 100px;
+}
+
+#directions li p,
+li h3 {
+  margin-bottom: var(--spacing-s);
+}
+
+#accommodation picture {
+  display: block;
+  margin-bottom: var(--spacing-m);
+  position: relative;
+}
+
+#accommodation picture::after {
+  display: block;
+  content: "";
+
+  position: absolute;
+  left: calc(var(--spacing-xs) - 1px);
+  bottom: calc(var(--spacing-xs) - 1px);
+
+  width: calc(100% - var(--spacing-s));
+  height: calc(100% - var(--spacing-s));
+  border: 1px solid var(--color-neutral-light);
+}
+
+#accommodation > p {
+  margin-bottom: calc(var(--spacing-m) + var(--spacing-xs));
+}
+
+#accommodation li {
+  margin: auto;
+  margin-bottom: var(--spacing-m);
+  max-width: 320px;
+}
+
+#accommodation li .link {
+  display: inline-block;
+  margin-bottom: var(--spacing-xs);
+}
+
+.button {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: var(--spacing-m);
+  align-items: center;
+  padding: var(--spacing-s) var(--spacing-m);
+  margin-top: var(--spacing-xs);
+
+  color: var(--color-neutral-light);
+  background-color: var(--color-secondary);
+  text-align: left;
+  text-wrap: balance;
+}
+
+.button:visited {
+  color: var(--color-neutral-light);
+}
+
+.button img {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+}
+
+#gifts-list,
+#playlist {
+  padding: var(--spacing-l) var(--spacing-m);
+  padding-bottom: var(--spacing-xl);
+}
+
+#gifts-list h2,
+#playlist h2 {
+  margin-bottom: calc(var(--spacing-m) + var(--spacing-xs));
+}
+
+#playlist p,
+#rsvp p {
+  margin-bottom: var(--spacing-m);
+}
+
+#rsvp {
+  background-color: var(--color-main);
+  color: var(--color-neutral-light);
+}
+
+#rsvp picture {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: var(--spacing-l);
+}
+
+#rsvp div {
+  padding: 0 var(--spacing-s);
+  padding-bottom: var(--spacing-m);
+}
+
+#rsvp h2 {
+  color: var(--color-neutral-light);
+}
+
+#rsvp .button {
+  background-color: var(--color-neutral-light);
+  color: var(--color-main);
 }
