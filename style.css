@@ -52,6 +52,7 @@ body {
 .link {
   text-decoration: underline;
   text-underline-position: under;
+  text-decoration-thickness: 1px;
   text-wrap: balance;
   line-height: 1.4;
 }
@@ -106,6 +107,12 @@ section:nth-of-type(even) h2 {
   text-align: left;
   margin-bottom: var(--spacing-s);
   justify-content: start;
+  align-items: center;
+}
+
+.icon-list li img {
+  width: 100%;
+  height: auto;
 }
 
 .note {
@@ -299,7 +306,11 @@ nav picture:has(a.logo) {
   color: var(--color-main);
 }
 
-.full-menu li:hover {
+.full-menu .button:visited {
+  color: var(--color-main);
+}
+
+.full-menu li:not(:last-child):hover {
   color: var(--color-main);
   text-decoration: underline;
   text-underline-offset: 0.45rem;
@@ -609,6 +620,7 @@ footer {
 @media screen and (min-width: 950px) {
   :root {
     /* FONTS */
+    --text-size-body: 26px;
     --text-size-title: 96px;
   }
 
@@ -648,6 +660,10 @@ footer {
     display: none;
   }
 
+  #hero div {
+    font-size: 30px;
+  }
+
   #hero h1 {
     font-size: 96px;
     line-height: 0.85;
@@ -656,6 +672,11 @@ footer {
   #accommodation ul {
     max-width: 1050px;
     grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  #rsvp a,
+  #playlist .button {
+    max-width: 22rem;
   }
 }
 

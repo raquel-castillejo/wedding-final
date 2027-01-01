@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Alisson & Marc</title>
+
+    <link
+      rel="stylesheet"
+      href="style.css"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="nav--mobile">
+        <!-- logo mobile -->
+        <picture>
+          <a
+            href="#"
+            class="logo"
+          >
+            <img
+              src="multimedia/logo.png"
+              alt="Alisson & Marc Phillip"
+            />
+          </a>
+        </picture>
+
+        <div
+          class="full-menu"
+          id="fullMenu"
+        >
+          <picture
+            class="close"
+            onclick="closeMenu()"
+          >
+            <img
+              src="multimedia/icons/close.png"
+              alt="Cerrar menú"
+            />
+          </picture>
+          <ul>
+            <li>
+              <a
+                href="#"
+                class="logo"
+                >Alisson &<br />Marc Phillip</a
+              >
+            </li>
+            <li onclick="closeMenu()">
+              <a href="#pre-wedding">Polterabend</a>
+            </li>
+            <li onclick="closeMenu()"><a href="#wedding">Hochzeit</a></li>
+            <li onclick="closeMenu()"><a href="#directions">Anfahrt</a></li>
+            <li onclick="closeMenu()">
+              <a href="#accommodation">Unterkunft</a>
+            </li>
+            <li onclick="closeMenu()"><a href="#gifts-list">Geschenke</a></li>
+            <li onclick="closeMenu()"><a href="#playlist">Playlist</a></li>
+            <li onclick="closeMenu()">
+              <a href="#rsvp">Sag uns Bescheid</a>
+            </li>
+            <li>
+              <a
+                href="wedding-es.html"
+                class="button"
+              >
+                <img
+                  src="multimedia/flags/spain-64.png"
+                  alt=""
+                />
+                <span>Auf deutsch ansehen</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- icon language -->
+        <picture>
+          <a href="wedding-es.html">
+            <img
+              src="multimedia/flags/spain-64.png"
+              alt="Ver en alemán"
+            />
+          </a>
+        </picture>
+
+        <!-- menu icon -->
+        <picture
+          id="openMenu"
+          onclick="openMenu()"
+        >
+          <img
+            src="multimedia/icons/menu.png"
+            alt="Menú"
+          />
+        </picture>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero">
+        <picture>
+          <img
+            src="multimedia/dance.jpg"
+            alt=""
+          />
+        </picture>
+
+        <div>
+          <p>Wir heiraten!</p>
+          <h1>Allison &<br />Marc Phillip</h1>
+          <p>Vom Lieben aus der Ferne zum Lieben für immer ganz nah.</p>
+          <p id="timing">Noch <span id="countdown">···</span> Tage</p>
+        </div>
+      </section>
+
+      <section id="pre-wedding">
+        <h2 class="section-title">Polterabend</h2>
+
+        <ul class="icon-list">
+          <li>
+            <img
+              src="multimedia/icons/calendar_pink.png"
+              alt=""
+            />
+            <p>Samstag, 19. Juni 2027.</p>
+          </li>
+          <li>
+            <img
+              src="multimedia/icons/clothes_pink.png"
+              alt=""
+            />
+            <p>Dresscode: Casual Chic.</p>
+          </li>
+          <li>
+            <img
+              src="multimedia/icons/address_pink.png"
+              alt=""
+            />
+            <p>
+              Madrid Zentrum.<br />
+              <span class="note"
+                >Vergiss nicht, uns kurz Bescheid zu geben ob du dabei
+                bist.</span
+              >
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="wedding">
+        <h2 class="section-title">Hochzeit</h2>
+
+        <ul class="icon-list">
+          <li>
+            <img
+              src="multimedia/icons/calendar_green.png"
+              alt=""
+            />
+            <p>Sonntag, 20. Juni 2027.</p>
+          </li>
+          <li>
+            <img
+              src="multimedia/icons/clothes_green.png"
+              alt=""
+            />
+            <p>Dresscode: Formal.</p>
+          </li>
+          <li>
+            <img
+              src="multimedia/icons/address_green.png"
+              alt=""
+            />
+            <p>
+              <a
+                href="https://maps.app.goo.gl/jqZaSJDyN3poxGDZ6"
+                class="link"
+                alt="Antigua Fábrica de Harinas, mapa"
+                >Antigua Fábrica de Harinas&nbsp;<span class="link-arrow"
+                  >&#x2197;</span
+                ></a
+              ><br />
+              Ctra. M-128, Km 1,3, 28189 <br />
+              Torremocha de Jarama, Madrid, Spanien
+            </p>
+          </li>
+        </ul>
+
+        <article>
+          <header>
+            <img
+              src="multimedia/icons/new.png"
+              alt=""
+            />
+            <h3>Tipps</h3>
+            <button
+              id="toggleTips"
+              class="button--toggle"
+              onclick="toggleTips()"
+            >
+              Öffnen
+            </button>
+          </header>
+          <ul
+            id="tips"
+            style="display: none"
+          >
+            <li>
+              Falls du leicht fröstelt, nimm für die Nacht etwas zum überziehen
+              mit.
+            </li>
+            <li>Bitte kein Weiß, Champagner oder Weiß mit hellen Mustern.</li>
+            <li>
+              Mädels vermeidet Schwarz &ndash; greifte gern zu fröhlichen
+              Farben.
+            </li>
+            <li>
+              Wähle Blockabsätze oder Absatzschoner, da ein Teil der Feier im
+              Garten stattfinden wird.
+            </li>
+          </ul>
+        </article>
+
+        <article>
+          <header>
+            <img
+              src="multimedia/icons/clock.png"
+              alt=""
+            />
+            <h3>Ablauf</h3>
+            <button
+              id="toggleTimetable"
+              class="button--toggle"
+              onclick="toggleTimetable()"
+            >
+              Öffnen
+            </button>
+          </header>
+          <div
+            id="timetable"
+            style="display: none"
+          >
+            <ul class="icon-list">
+              <li>
+                <img
+                  src="multimedia/icons/info-wed/toast.png"
+                  alt=""
+                />
+                <p>
+                  <span class="hour">18.00</span>
+                  <br />
+                  Ankommen & Welcome Drink.
+                </p>
+              </li>
+              <li>
+                <img
+                  src="multimedia/icons/info-wed/ring.png"
+                  alt=""
+                />
+                <p>
+                  <span class="hour">18.30</span>
+                  <br />
+                  Trauung.
+                </p>
+              </li>
+              <li>
+                <img
+                  src="multimedia/icons/info-wed/coctel.png"
+                  alt=""
+                />
+                <p>
+                  <span class="hour">19.30</span>
+                  <br />
+                  Drinks.
+                </p>
+              </li>
+              <li>
+                <img
+                  src="multimedia/icons/info-wed/plates.png"
+                  alt=""
+                />
+                <p>
+                  <span class="hour">21.30</span>
+                  <br />
+                  Dinner.
+                </p>
+              </li>
+              <li>
+                <img
+                  src="multimedia/icons/info-wed/music-heart.png"
+                  alt=""
+                />
+                <p>
+                  <span class="hour">23.30</span>
+                  <br />
+                  Eröffnungstanz.
+                </p>
+              </li>
+              <li>
+                <img
+                  src="multimedia/icons/info-wed/music.png"
+                  alt=""
+                />
+                <p>
+                  <span class="hour">00.00</span>
+                  <br />
+                  Dancefloor frei.
+                </p>
+              </li>
+              <li>
+                <img
+                  src="multimedia/icons/info-wed/confeti.png"
+                  alt=""
+                />
+                <p>
+                  <span class="hour">00.30</span>
+                  <br />
+                  Party & Tanz.
+                </p>
+              </li>
+              <li>
+                <img
+                  src="multimedia/icons/info-wed/tapas.png"
+                  alt=""
+                />
+                <p>
+                  <span class="hour">02.00</span>
+                  <br />
+                  Mitternachtssnack.
+                </p>
+              </li>
+              <li>
+                <img
+                  src="multimedia/icons/info-wed/confeti.png"
+                  alt=""
+                />
+                <p>
+                  <span class="hour">05.00</span>
+                  <br />
+                  Ende der Feier.
+                </p>
+              </li>
+            </ul>
+            <p class="note">
+              Hinweis: Richtzeiten &ndash; kleine Abweichungen möglich.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section id="directions">
+        <h2 class="section-title">Anfahrt</h2>
+
+        <ul>
+          <li>
+            <picture>
+              <img
+                src="multimedia/car.png"
+                alt=""
+              />
+            </picture>
+            <h3>Mit dem auto</h3>
+            <p>Parkplätze sind für euch reserviert.</p>
+          </li>
+          <li>
+            <picture>
+              <img
+                src="multimedia/bus.png"
+                alt=""
+              />
+            </picture>
+            <h3>Mit unserem shuttlebus</h3>
+            <p>
+              Gib das bitte bei deiner Zusage an. Treffpunkte: Avenida de
+              América und Ascao.
+            </p>
+            <p>
+              Abfahrt zur Finca: 16:50 Uhr. Rückfahrt nach Madrid: 02:00 Uhr und
+              05:30 Uhr.
+            </p>
+            <p>Komm am besten 15 Minuten vor Abfahrt zum Treffpunkt.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="accommodation">
+        <picture>
+          <img
+            src="multimedia/hug.jpg"
+            alt=""
+          />
+        </picture>
+
+        <h2 class="section-title">Unterkunft</h2>
+
+        <p>Für euren Aufenthalt haben wir diese Hotels für euch ausgesucht:</p>
+        <ul>
+          <!-- H10 Puerta de Alcalá -->
+          <li>
+            <p>
+              <a
+                href="https://maps.app.goo.gl/BxDDfp3xWyc9zPGq7"
+                class="link"
+                alt="H10 Puerta de Alcalá, mapa"
+                >H10 Puerta de Alcalá <span class="link-arrow">&#x2197;</span>
+              </a>
+            </p>
+            <p>C/ Alcalá, 66</p>
+            <p>28009 Madrid</p>
+            <p>(+34) 914 351 060</p>
+            <a
+              href="https://www.h10hotels.com/en/madrid-hotels/h10-puerta-de-alcala"
+              class="button"
+            >
+              <span>H10 Puerta de Alcalá buchen</span>
+              <img
+                src="multimedia/icons/external-link_white.png"
+                alt=""
+              />
+            </a>
+          </li>
+
+          <!-- NYX Hotel Madrid -->
+          <li>
+            <p>
+              <a
+                href="https://maps.app.goo.gl/6qS6pPHyYs46KHNT8"
+                class="link"
+                >NYX Hotel Madrid<span class="link-arrow">&#x2197;</span>
+              </a>
+            </p>
+            <p>C/ del Aviador Zorita, 34</p>
+            <p>28020 Madrid</p>
+            <p>(+34) 93 0882900</p>
+            <a
+              href="https://www.leonardo-hotels.es/madrid/nyx-hotel-madrid"
+              class="button"
+            >
+              <span>NYX Hotel Madrid buchen</span>
+              <img
+                src="multimedia/icons/external-link_white.png"
+                alt=""
+              />
+            </a>
+          </li>
+
+          <!-- Radisson Blu Hotel Prado -->
+          <li>
+            <p>
+              <a
+                href="https://maps.app.goo.gl/1UtHQFkX8LVvDX4g9"
+                class="link"
+                alt="Radisson Blu Hotel, mapa"
+                >Radisson Blu Hotel Prado<span class="link-arrow"
+                  >&#x2197;</span
+                >
+              </a>
+            </p>
+            <p>C/ de Moratín, 52</p>
+            <p>28014 Madrid</p>
+            <p>(+34) 91 524 26 26</p>
+            <a
+              href="https://www.radissonhotels.com/en-us/hotels/radisson-blu-madrid-prado"
+              class="button"
+            >
+              <span>Radisson Blu Hotel Prado buchen</span>
+              <img
+                src="multimedia/icons/external-link_white.png"
+                alt=""
+            /></a>
+          </li>
+
+          <!-- Ocean Drive Madrid -->
+          <li class="anotherHotel">
+            <p>
+              <a
+                href="https://maps.app.goo.gl/hs2jAuuxQV83zAyy7"
+                class="link"
+                alt="Ocean Drive Madrid, mapa"
+                >Ocean Drive Madrid<span class="link-arrow">&#x2197;</span>
+              </a>
+            </p>
+            <p>Plaza de Isabel II, 7</p>
+            <p>28013 Madrid</p>
+            <p>(+34) 910 88 28 04</p>
+            <a
+              href="https://www.od-hotels.com/ocean-drive-madrid"
+              class="button"
+            >
+              <span>Ocean Drive Madrid buchen</span>
+              <img
+                src="multimedia/icons/external-link_white.png"
+                alt=""
+            /></a>
+          </li>
+
+          <!-- hotel Wellington -->
+          <li class="anotherHotel">
+            <p>
+              <a
+                href="https://maps.app.goo.gl/4gUdAAzMdzJ2rRAMA"
+                class="link"
+                alt="Hotel Wellington, mapa"
+                >Hotel Wellington<span class="link-arrow">&#x2197;</span></a
+              >
+            </p>
+            <p>C/ Velázquez, 8</p>
+            <p>28001 Madrid</p>
+            <p>(+34) 915 75 44 00</p>
+            <a
+              href="https://www.hotelsone.com/madrid-hotels-es/wellington-hotel-spa-madrid.de.html"
+              class="button"
+            >
+              <span>Hotel Wellington buchen</span
+              ><img
+                src="multimedia/icons/external-link_white.png"
+                alt=""
+            /></a>
+          </li>
+
+          <!-- Novotel Madrid Center -->
+          <li class="anotherHotel">
+            <p>
+              <a
+                href="https://maps.app.goo.gl/2xc1Lyp1Veh9aUUS8"
+                class="link"
+                alt="Novotel Madrid, mapa"
+                >Novotel Madrid Center<span class="link-arrow">&#x2197;</span>
+              </a>
+            </p>
+            <p>C/ O'Donnell, 53</p>
+            <p>28009 Madrid</p>
+            <p>(+34) 912 21 40 60</p>
+            <a
+              href="https://www.novotelmadridcenter.com/"
+              class="button"
+              ><span>Novotel Madrid Center buchen</span
+              ><img
+                src="multimedia/icons/external-link_white.png"
+                alt=""
+            /></a>
+          </li>
+
+          <!-- AC Hotel Avenida de América -->
+          <li class="anotherHotel">
+            <p>
+              <a
+                href="https://maps.app.goo.gl/Pd2VpvdZG1q4to2H8"
+                class="link"
+                alt="Hotel Avenida de América, mapa"
+                >AC Hotel Avenida de América<span class="link-arrow"
+                  >&#x2197;</span
+                >
+              </a>
+            </p>
+            <p>C/ Cartagena, 83-85</p>
+            <p>28028 Madrid</p>
+            <p>(+34) 917 24 42 40</p>
+            <a
+              href="https://www.marriott.com/es/default.mi"
+              class="button"
+              ><span>AC Hotel Avenida de América buchen</span>
+              <img
+                src="multimedia/icons/external-link_white.png"
+                alt=""
+            /></a>
+          </li>
+        </ul>
+
+        <button
+          id="toggleHotels"
+          class="button--toggle"
+          onclick="toggleHotels()"
+        >
+          + Mehr hotels anzeigen +
+        </button>
+      </section>
+
+      <section id="gifts-list">
+        <h2 class="section-title">Geschenke</h2>
+        <p>
+          Das schönste Geschenk seid ihr &ndash; und dass ihr diesen Tag mit uns
+          teilt. Wenn ihr uns darüber hinaus eine Freude machen möchtet, freuen
+          wir uns sehr über einen Beitrag für unseren gemeinsamen Start.
+        </p>
+      </section>
+
+      <section id="playlist">
+        <h2 class="section-title">Playlist</h2>
+        <p>
+          Jede Geschichte hat ihren eigenen Soundtrack. Pack gern deine
+          Lieblingssongs auf unsere Liste!
+        </p>
+        <a
+          href="https://open.spotify.com/playlist/12OpkJHUwQix77tV2zxm49?si=gxZtcgFpTs-k81h62a_8kQ&pi=HVEYkGuyTu-Kt&pt=b0a480f68a5e2929862db1bbe5e4ac7b"
+          class="button"
+        >
+          <span>Songs hinzufügen</span>
+          <img
+            src="multimedia/icons/external-link_white.png"
+            alt=""
+        /></a>
+      </section>
+
+      <section id="rsvp">
+        <picture>
+          <img
+            src="multimedia/wine.jpg"
+            alt=""
+          />
+        </picture>
+
+        <div>
+          <h2 class="section-title">Sag uns Bescheid</h2>
+          <p>
+            Bitte gib uns bis zum 30. Januar 2027 Bescheid, ob du dabei bist.
+          </p>
+          <a
+            href="https://forms.gle/1v7uKn7DERVQa8d88"
+            class="button"
+            ><span>Jetzt zusagen</span>
+            <img
+              src="multimedia/icons/external-link_pink.png"
+              alt=""
+          /></a>
+        </div>
+      </section>
+    </main>
+  </body>
+  <footer>
+    <p class="note">
+      Danke, dass ihr diesen besonderen Moment mit uns teilt. Bei Fragen meldet
+      euch jederzeit gerne!
+    </p>
+    <p class="signature">Alisson &&nbsp; Marc Philipp</p>
+  </footer>
+
+  <script>
+    var menu = document.getElementById("fullMenu");
+    function openMenu() {
+      menu.style.display = "block";
+    }
+
+    function closeMenu() {
+      if (matchMedia("only screen and (max-width: 950px)").matches) {
+        menu.style.display = "none";
+      }
+    }
+
+    function toggleTips() {
+      var x = document.getElementById("tips");
+      if (x.style.display === "none") {
+        x.style.display = "block";
+        document.getElementById("toggleTips").textContent = "Schliessen";
+      } else {
+        x.style.display = "none";
+        document.getElementById("toggleTips").textContent = "Öffnen";
+      }
+    }
+
+    function toggleTimetable() {
+      var x = document.getElementById("timetable");
+      if (x.style.display === "none") {
+        x.style.display = "block";
+        document.getElementById("toggleTimetable").textContent = "Schliessen";
+      } else {
+        x.style.display = "none";
+        document.getElementById("toggleTimetable").textContent = "Öffnen";
+      }
+    }
+
+    function toggleHotels() {
+      const hotels = document.querySelectorAll(".anotherHotel");
+      hotels.forEach((hotel) => {
+        // do something with each element
+
+        if (hotel.style.display === "none") {
+          hotel.style.display = "block";
+          document.getElementById("toggleHotels").textContent =
+            "- Weniger Hotels Anzeigen. -";
+        } else {
+          hotel.style.display = "none";
+          document.getElementById("toggleHotels").textContent =
+            "+ Mehr Hotels Anzeigen +";
+        }
+      });
+    }
+
+    // Converting string to required date format
+    let deadline = new Date("Jun 20, 2027 23:59:59").getTime();
+
+    let x = setInterval(function () {
+      // Getting current time in required format
+      let now = new Date().getTime();
+      // Calculating the difference
+      let t = deadline - now;
+      // Getting value of days, hours, minutes, seconds
+      let days = Math.floor(t / (1000 * 60 * 60 * 24));
+
+      // Output the remaining time
+      document.getElementById("countdown").textContent = days;
+
+      // Output for over time
+      if (t < 0) {
+        clearInterval(x);
+        document.getElementById("demo").textContent = "0";
+      }
+    }, 1000);
+  </script>
+</html>
