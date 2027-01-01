@@ -154,6 +154,7 @@ h3 {
 
   text-decoration: underline;
   text-underline-position: under;
+  text-decoration-thickness: 2px;
 
   justify-self: right;
   margin-left: auto;
@@ -165,6 +166,8 @@ h3 {
 
 .button--toggle:hover {
   cursor: pointer;
+  font-weight: 700;
+  text-decoration-thickness: 4px;
 }
 
 article header img {
@@ -294,6 +297,15 @@ nav picture:has(a.logo) {
   background-color: transparent;
   border: 1px solid var(--color-main);
   color: var(--color-main);
+}
+
+.full-menu li:hover {
+  color: var(--color-main);
+  text-decoration: underline;
+  text-underline-offset: 0.45rem;
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+  text-decoration-color: var(--color-main);
 }
 
 .full-menu .close {
@@ -426,6 +438,10 @@ li h3 {
   background-color: var(--color-secondary);
   text-align: left;
   text-wrap: balance;
+}
+
+.button:hover {
+  opacity: 0.7;
 }
 
 .button:visited {

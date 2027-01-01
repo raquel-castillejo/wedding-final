@@ -1,0 +1,141 @@
+@import url("https://fonts.googleapis.com/css2?family=Alegreya+Sans+SC:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Alegreya+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Italianno&display=swap");
+
+:root {
+  /* COLORS */
+  --color-main-dark: #981b3d;
+  --color-main: #981b3d;
+  --color-main-light: #fbe9eb;
+  --color-secondary: #807637;
+  --color-neutral-dark: #463939;
+  --color-neutral-light: #fff;
+
+  /* FONTS */
+  --text-ff-main: "Alegreya Sans", sans-serif;
+  --text-ff-main-small-caps: "Alegreya Sans SC", sans-serif;
+  --text-ff-secondary: "Italianno", cursive;
+  --text-size-body: 24px;
+  --text-size-title: 72px;
+  --text-size-small: 20px;
+
+  /* SPACING */
+  --spacing-xxs: 4px;
+  --spacing-xs: 8px;
+  --spacing-s: 16px;
+  --spacing-m: 24px;
+  --spacing-l: 48px;
+  --spacing-xl: 64px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+  font-family: var(--text-ff-main);
+  font-weight: 300;
+  font-size: var(--text-size-body);
+  width: 100vw;
+  min-height: 100vh;
+  padding: var(--spacing-m);
+
+  background-image: url(multimedia/index-bg.jpg);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+picture {
+  display: block;
+  position: relative;
+
+  width: 100%;
+  max-width: 1000px;
+  height: auto;
+  margin-bottom: var(--spacing-m);
+}
+
+picture img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+picture::after {
+  display: block;
+  content: "";
+
+  position: absolute;
+  left: calc(var(--spacing-xs) - 1px);
+  bottom: calc(var(--spacing-xs) - 1px);
+
+  width: calc(100% - var(--spacing-s));
+  height: calc(100% - var(--spacing-s));
+  border: 1px solid var(--color-neutral-light);
+}
+
+.button {
+  display: flex;
+  width: 100%;
+  flex-direction: row;
+  gap: var(--spacing-s);
+
+  justify-content: center;
+  align-items: center;
+  padding: var(--spacing-s) var(--spacing-m);
+  margin-top: var(--spacing-xs);
+
+  background-color: var(--color-neutral-light);
+  border: 2px solid var(--color-main);
+  color: var(--color-main);
+
+  font-weight: 400;
+}
+
+.button:hover,
+.button:visited:hover,
+.button:active {
+  background-color: var(--color-main);
+  color: var(--color-neutral-light);
+}
+
+.button:visited {
+  color: var(--color-main);
+}
+
+.button img {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+}
+
+@media screen and (min-width: 700px) {
+  picture {
+    padding: 0 var(--spacing-m);
+  }
+
+  picture::after {
+    width: calc(100% - (var(--spacing-m) * 2) - var(--spacing-s));
+    left: calc(var(--spacing-xs) + var(--spacing-m) - 1px);
+  }
+
+  .button {
+    font-size: 2rem;
+  }
+
+  .select-language {
+    display: flex;
+    flex-direction: row;
+    gap: var(--spacing-m);
+  }
+}
