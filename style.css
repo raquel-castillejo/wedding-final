@@ -550,8 +550,7 @@ footer {
 /* ******* */
 
 #tips,
-#timetable,
-.anotherHotel {
+#timetable {
   display: none;
 }
 
@@ -591,7 +590,7 @@ footer {
   }
 
   .anotherHotel {
-    display: block;
+    display: block important!;
   }
 
   #toggleHotels {
