@@ -258,18 +258,17 @@ header {
   gap: var(--spacing-s);
 }
 
-nav img {
-  display: block;
-  width: 28px;
-  height: 28px;
-}
-
 nav picture:has(a.logo) {
   margin-right: auto;
 }
 
-.logo img {
+nav img {
   display: block;
+  height: 28px;
+  width: 28px;
+}
+
+nav .logo img {
   height: 30px;
   width: auto;
 }
