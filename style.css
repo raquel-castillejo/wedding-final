@@ -258,12 +258,20 @@ header {
   gap: var(--spacing-s);
 }
 
+nav img {
+  display: block;
+  width: 28px;
+  height: 28px;
+}
+
 nav picture:has(a.logo) {
   margin-right: auto;
 }
 
-.logo {
-  font-family: var(--text-ff-secondary);
+.logo img {
+  display: block;
+  height: 30px;
+  width: auto;
 }
 
 .full-menu {
