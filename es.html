@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta
@@ -50,26 +50,24 @@
                 >Alisson &<br />Marc Phillip</a
               >
             </li>
+            <li onclick="closeMenu()"><a href="#pre-wedding">Pre-boda</a></li>
+            <li onclick="closeMenu()"><a href="#wedding">Boda</a></li>
+            <li onclick="closeMenu()"><a href="#directions">Cómo llegar</a></li>
             <li onclick="closeMenu()">
-              <a href="#pre-wedding">Polterabend</a>
+              <a href="#accommodation">Alojamiento</a>
             </li>
-            <li onclick="closeMenu()"><a href="#wedding">Hochzeit</a></li>
-            <li onclick="closeMenu()"><a href="#directions">Anfahrt</a></li>
-            <li onclick="closeMenu()">
-              <a href="#accommodation">Unterkunft</a>
-            </li>
-            <li onclick="closeMenu()"><a href="#gifts-list">Geschenke</a></li>
+            <li onclick="closeMenu()"><a href="#gifts-list">Regalos</a></li>
             <li onclick="closeMenu()"><a href="#playlist">Playlist</a></li>
             <li onclick="closeMenu()">
-              <a href="#rsvp">Sag uns Bescheid</a>
+              <a href="#rsvp">Confirma tu asistencia</a>
             </li>
             <li>
               <a
-                href="wedding-es.html"
+                href="de.html"
                 class="button"
               >
                 <img
-                  src="multimedia/flags/spain-64.png"
+                  src="multimedia/flags/germany-64.png"
                   alt=""
                 />
                 <span>Auf deutsch ansehen</span>
@@ -80,9 +78,9 @@
 
         <!-- icon language -->
         <picture>
-          <a href="wedding-es.html">
+          <a href="de.html">
             <img
-              src="multimedia/flags/spain-64.png"
+              src="multimedia/flags/germany-64.png"
               alt="Ver en alemán"
             />
           </a>
@@ -111,15 +109,15 @@
         </picture>
 
         <div>
-          <p>Wir heiraten!</p>
+          <p>¡Nos casamos!</p>
           <h1>Allison &<br />Marc Phillip</h1>
-          <p>Vom Lieben aus der Ferne zum Lieben für immer ganz nah.</p>
-          <p id="timing">Noch <span id="countdown">···</span> Tage</p>
+          <p>De querernos de lejos<br />a querernos siempre cerca</p>
+          <p id="timing">Faltan <span id="countdown">···</span> días</p>
         </div>
       </section>
 
       <section id="pre-wedding">
-        <h2 class="section-title">Polterabend</h2>
+        <h2 class="section-title">Pre-Boda</h2>
 
         <ul class="icon-list">
           <li>
@@ -127,14 +125,14 @@
               src="multimedia/icons/calendar_pink.png"
               alt=""
             />
-            <p>Samstag, 19. Juni 2027.</p>
+            <p>Sábado 19 de junio de 2027.</p>
           </li>
           <li>
             <img
               src="multimedia/icons/clothes_pink.png"
               alt=""
             />
-            <p>Dresscode: Casual Chic.</p>
+            <p>Código de vestimenta: casual chic.</p>
           </li>
           <li>
             <img
@@ -142,18 +140,15 @@
               alt=""
             />
             <p>
-              Madrid Zentrum.<br />
-              <span class="note"
-                >Vergiss nicht, uns kurz Bescheid zu geben ob du dabei
-                bist.</span
-              >
+              Madrid Centro.<br />
+              <span class="note">No olvides confirmar tu asistencia.</span>
             </p>
           </li>
         </ul>
       </section>
 
       <section id="wedding">
-        <h2 class="section-title">Hochzeit</h2>
+        <h2 class="section-title">Boda</h2>
 
         <ul class="icon-list">
           <li>
@@ -161,14 +156,14 @@
               src="multimedia/icons/calendar_green.png"
               alt=""
             />
-            <p>Sonntag, 20. Juni 2027.</p>
+            <p>Domingo 20 de junio de 2027.</p>
           </li>
           <li>
             <img
               src="multimedia/icons/clothes_green.png"
               alt=""
             />
-            <p>Dresscode: Formal.</p>
+            <p>Código de vestimenta: formal, black-tie bienvenido.</p>
           </li>
           <li>
             <img
@@ -185,7 +180,7 @@
                 ></a
               ><br />
               Ctra. M-128, Km 1,3, 28189 <br />
-              Torremocha de Jarama, Madrid, Spanien
+              Torremocha de Jarama, Madrid, España
             </p>
           </li>
         </ul>
@@ -196,31 +191,27 @@
               src="multimedia/icons/new.png"
               alt=""
             />
-            <h3>Tipps</h3>
+            <h3>Consejos</h3>
             <button
               id="toggleTips"
               class="button--toggle"
               onclick="toggleTips()"
             >
-              Öffnen
+              Abrir
             </button>
           </header>
           <ul
             id="tips"
             style="display: none"
           >
+            <li>Llevar algo de abrigo para la noche ya que refresca.</li>
             <li>
-              Falls du leicht fröstelt, nimm für die Nacht etwas zum überziehen
-              mit.
+              No usar rojo, ni granate, ni blanco, ni champagne, ni blanco con
+              estampados claros.
             </li>
-            <li>Bitte kein Weiß, Champagner oder Weiß mit hellen Mustern.</li>
+            <li>Chicas evitar llevar negro, usar colores alegres.</li>
             <li>
-              Mädels vermeidet Schwarz &ndash; greifte gern zu fröhlichen
-              Farben.
-            </li>
-            <li>
-              Wähle Blockabsätze oder Absatzschoner, da ein Teil der Feier im
-              Garten stattfinden wird.
+              Usar tacones ancho o cubretacones ya que se celebrará en jardines.
             </li>
           </ul>
         </article>
@@ -231,13 +222,13 @@
               src="multimedia/icons/clock.png"
               alt=""
             />
-            <h3>Ablauf</h3>
+            <h3>Horario</h3>
             <button
               id="toggleTimetable"
               class="button--toggle"
               onclick="toggleTimetable()"
             >
-              Öffnen
+              Abrir
             </button>
           </header>
           <div
@@ -253,7 +244,7 @@
                 <p>
                   <span class="hour">18.00</span>
                   <br />
-                  Ankommen & Welcome Drink.
+                  Recepción de los invitados y copa de bienvenida.
                 </p>
               </li>
               <li>
@@ -264,7 +255,7 @@
                 <p>
                   <span class="hour">18.30</span>
                   <br />
-                  Trauung.
+                  Ceremonia nupcial.
                 </p>
               </li>
               <li>
@@ -275,7 +266,7 @@
                 <p>
                   <span class="hour">19.30</span>
                   <br />
-                  Drinks.
+                  Cocktail.
                 </p>
               </li>
               <li>
@@ -286,7 +277,7 @@
                 <p>
                   <span class="hour">21.30</span>
                   <br />
-                  Dinner.
+                  Cena.
                 </p>
               </li>
               <li>
@@ -297,7 +288,7 @@
                 <p>
                   <span class="hour">23.30</span>
                   <br />
-                  Eröffnungstanz.
+                  Baile inaugural de los novios.
                 </p>
               </li>
               <li>
@@ -308,7 +299,7 @@
                 <p>
                   <span class="hour">00.00</span>
                   <br />
-                  Dancefloor frei.
+                  Apertura de la pista de baile.
                 </p>
               </li>
               <li>
@@ -319,7 +310,7 @@
                 <p>
                   <span class="hour">00.30</span>
                   <br />
-                  Party & Tanz.
+                  Celebración y baile.
                 </p>
               </li>
               <li>
@@ -330,7 +321,7 @@
                 <p>
                   <span class="hour">02.00</span>
                   <br />
-                  Mitternachtssnack.
+                  Recena.
                 </p>
               </li>
               <li>
@@ -341,19 +332,17 @@
                 <p>
                   <span class="hour">05.00</span>
                   <br />
-                  Ende der Feier.
+                  Fin de la celebración.
                 </p>
               </li>
             </ul>
-            <p class="note">
-              Hinweis: Richtzeiten &ndash; kleine Abweichungen möglich.
-            </p>
+            <p class="note">Nota: son horarios orientativos.</p>
           </div>
         </article>
       </section>
 
       <section id="directions">
-        <h2 class="section-title">Anfahrt</h2>
+        <h2 class="section-title">Cómo llegar</h2>
 
         <ul>
           <li>
@@ -363,8 +352,8 @@
                 alt=""
               />
             </picture>
-            <h3>Mit dem auto</h3>
-            <p>Parkplätze sind für euch reserviert.</p>
+            <h3>Si vienes en coche</h3>
+            <p>Hay parking reservado.</p>
           </li>
           <li>
             <picture>
@@ -373,16 +362,19 @@
                 alt=""
               />
             </picture>
-            <h3>Mit unserem shuttlebus</h3>
+            <h3>Si vienes en nuestro autobús reservado</h3>
             <p>
-              Gib das bitte bei deiner Zusage an. Treffpunkte: Avenida de
-              América und Ascao.
+              No olvides indicarlo al confirmar tu asistencia. Puntos de
+              encuentro: Avenida de América y Ascao.
             </p>
             <p>
-              Abfahrt zur Finca: 16:50 Uhr. Rückfahrt nach Madrid: 02:00 Uhr und
-              05:30 Uhr.
+              Horario de salida del autobús hacia la finca: 16:50 h. Horario de
+              salida del autobús hacia Madrid: 2:00 h. y 5:30 h.
             </p>
-            <p>Komm am besten 15 Minuten vor Abfahrt zum Treffpunkt.</p>
+            <p>
+              Se recomienda llegar al punto de encuentro 15 min antes de la
+              salida.
+            </p>
           </li>
         </ul>
       </section>
@@ -395,9 +387,9 @@
           />
         </picture>
 
-        <h2 class="section-title">Unterkunft</h2>
+        <h2 class="section-title">Alojamiento</h2>
 
-        <p>Für euren Aufenthalt haben wir diese Hotels für euch ausgesucht:</p>
+        <p>Os sugerimos los siguientes hoteles para vuestra estancia.</p>
         <ul>
           <!-- H10 Puerta de Alcalá -->
           <li>
@@ -406,7 +398,7 @@
                 href="https://maps.app.goo.gl/BxDDfp3xWyc9zPGq7"
                 class="link"
                 alt="H10 Puerta de Alcalá, mapa"
-                >H10 Puerta de Alcalá <span class="link-arrow">&#x2197;</span>
+                >H10 Puerta de Alcalá<span class="link-arrow">&#x2197;</span>
               </a>
             </p>
             <p>C/ Alcalá, 66</p>
@@ -416,7 +408,7 @@
               href="https://www.h10hotels.com/en/madrid-hotels/h10-puerta-de-alcala"
               class="button"
             >
-              <span>H10 Puerta de Alcalá buchen</span>
+              <span>Reservar en H10 Puerta de Alcalá</span>
               <img
                 src="multimedia/icons/external-link_white.png"
                 alt=""
@@ -440,7 +432,7 @@
               href="https://www.leonardo-hotels.es/madrid/nyx-hotel-madrid"
               class="button"
             >
-              <span>NYX Hotel Madrid buchen</span>
+              <span>Reservar en NYX Hotel Madrid </span>
               <img
                 src="multimedia/icons/external-link_white.png"
                 alt=""
@@ -467,7 +459,7 @@
               href="https://www.radissonhotels.com/en-us/hotels/radisson-blu-madrid-prado"
               class="button"
             >
-              <span>Radisson Blu Hotel Prado buchen</span>
+              <span>Reservar en Radisson Blu Hotel Prado</span>
               <img
                 src="multimedia/icons/external-link_white.png"
                 alt=""
@@ -491,7 +483,7 @@
               href="https://www.od-hotels.com/ocean-drive-madrid"
               class="button"
             >
-              <span>Ocean Drive Madrid buchen</span>
+              <span>Reservar en Ocean Drive Madrid</span>
               <img
                 src="multimedia/icons/external-link_white.png"
                 alt=""
@@ -515,7 +507,7 @@
               href="https://www.hotelsone.com/madrid-hotels-es/wellington-hotel-spa-madrid.de.html"
               class="button"
             >
-              <span>Hotel Wellington buchen</span
+              <span>Reservar en Hotel Wellington</span
               ><img
                 src="multimedia/icons/external-link_white.png"
                 alt=""
@@ -538,7 +530,7 @@
             <a
               href="https://www.novotelmadridcenter.com/"
               class="button"
-              ><span>Novotel Madrid Center buchen</span
+              ><span>Reservar en Novotel Madrid Center</span
               ><img
                 src="multimedia/icons/external-link_white.png"
                 alt=""
@@ -563,7 +555,7 @@
             <a
               href="https://www.marriott.com/es/default.mi"
               class="button"
-              ><span>AC Hotel Avenida de América buchen</span>
+              ><span>Reservar en AC Hotel Avenida de América</span>
               <img
                 src="multimedia/icons/external-link_white.png"
                 alt=""
@@ -576,30 +568,30 @@
           class="button--toggle"
           onclick="toggleHotels()"
         >
-          + Mehr hotels anzeigen +
+          + Ver más hoteles +
         </button>
       </section>
 
       <section id="gifts-list">
-        <h2 class="section-title">Geschenke</h2>
+        <h2 class="section-title">Regalos</h2>
         <p>
-          Das schönste Geschenk seid ihr &ndash; und dass ihr diesen Tag mit uns
-          teilt. Wenn ihr uns darüber hinaus eine Freude machen möchtet, freuen
-          wir uns sehr über einen Beitrag für unseren gemeinsamen Start.
+          El mejor regalo es que nos acompañéis en este día tan importante para
+          nosotros. Si queréis tener un detalle con nosotros, agradeceremos
+          vuestra aportación económica para esta nueva etapa de nuestra vida.
         </p>
       </section>
 
       <section id="playlist">
         <h2 class="section-title">Playlist</h2>
         <p>
-          Jede Geschichte hat ihren eigenen Soundtrack. Pack gern deine
-          Lieblingssongs auf unsere Liste!
+          Cada historia tiene su propia banda sonora. Ayúdanos a crear la
+          nuestra añadiendo las canciones que no pueden faltar en la fiesta.
         </p>
         <a
           href="https://open.spotify.com/playlist/12OpkJHUwQix77tV2zxm49?si=gxZtcgFpTs-k81h62a_8kQ&pi=HVEYkGuyTu-Kt&pt=b0a480f68a5e2929862db1bbe5e4ac7b"
           class="button"
         >
-          <span>Songs hinzufügen</span>
+          <span>Colaborar en la playlist</span>
           <img
             src="multimedia/icons/external-link_white.png"
             alt=""
@@ -615,14 +607,14 @@
         </picture>
 
         <div>
-          <h2 class="section-title">Sag uns Bescheid</h2>
+          <h2 class="section-title">Confirma tu asistencia</h2>
           <p>
-            Bitte gib uns bis zum 30. Januar 2027 Bescheid, ob du dabei bist.
+            Por favor, confirma tu asistencia antes del 30 de enero de 2027.
           </p>
           <a
-            href="https://forms.gle/1v7uKn7DERVQa8d88"
+            href="https://forms.gle/EFgQr1L8U2LZVKSc6"
             class="button"
-            ><span>Jetzt zusagen</span>
+            ><span>Confirma tu asistencia</span>
             <img
               src="multimedia/icons/external-link_pink.png"
               alt=""
@@ -633,8 +625,8 @@
   </body>
   <footer>
     <p class="note">
-      Danke, dass ihr diesen besonderen Moment mit uns teilt. Bei Fragen meldet
-      euch jederzeit gerne!
+      Gracias por acompañarnos en este momento tan especial. No dudéis en
+      contactar con nosotros si tenéis cualquier duda.
     </p>
     <p class="signature">Alisson &&nbsp; Marc Philipp</p>
   </footer>
@@ -655,10 +647,10 @@
       var x = document.getElementById("tips");
       if (x.style.display === "none") {
         x.style.display = "block";
-        document.getElementById("toggleTips").textContent = "Schliessen";
+        document.getElementById("toggleTips").textContent = "Cerrar";
       } else {
         x.style.display = "none";
-        document.getElementById("toggleTips").textContent = "Öffnen";
+        document.getElementById("toggleTips").textContent = "Abrir";
       }
     }
 
@@ -666,10 +658,10 @@
       var x = document.getElementById("timetable");
       if (x.style.display === "none") {
         x.style.display = "block";
-        document.getElementById("toggleTimetable").textContent = "Schliessen";
+        document.getElementById("toggleTimetable").textContent = "Cerrar";
       } else {
         x.style.display = "none";
-        document.getElementById("toggleTimetable").textContent = "Öffnen";
+        document.getElementById("toggleTimetable").textContent = "Abrir";
       }
     }
 
@@ -681,11 +673,11 @@
         if (hotel.style.display === "none") {
           hotel.style.display = "block";
           document.getElementById("toggleHotels").textContent =
-            "- Weniger Hotels Anzeigen. -";
+            "- Ver menos hoteles -";
         } else {
           hotel.style.display = "none";
           document.getElementById("toggleHotels").textContent =
-            "+ Mehr Hotels Anzeigen +";
+            "+ Ver más hoteles +";
         }
       });
     }
